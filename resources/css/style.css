@@ -1,0 +1,55 @@
+/* 1. Global Styles */
+body {
+    background-color: black;
+    color: white;
+    font-family: Verdana, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. Header & Headings */
+h1 {
+    font-size: 50px;
+    font-weight: normal;
+    margin-top: 50px;
+}
+
+h2 {
+    font-size: 42px;
+    font-weight: 300;
+    margin-top: 40px;
+}
+
+/* 3. Links / Call to Action */
+.cta-link {
+    color: aquamarine;
+    font-size: 16px;
+    text-decoration: underline;
+}
+
+/* 4. Media Elements (Video & Images) */
+video, img {
+    display: block;
+    margin: 32px auto;
+    max-width: 100%;
+}
+
+/* Custom size for the phone icon to match the mock scale */
+img[src*="phone.png"] {
+    max-height: 120px;
+}
+
+/* 5. Text & Descriptions */
+p {
+    font-size: 21px;
+    color: white;
+    margin: 20px 0;
+}
+
+/* 6. Footer */
+footer {
+    text-align: right;
+    color: gray;
+    padding: 40px 20px;
+}
